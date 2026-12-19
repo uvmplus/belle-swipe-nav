@@ -1,0 +1,35 @@
+.belle-swipe-pill {
+  position: fixed;
+  top: 50%;
+  z-index: 9999;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background-color: var(--belle-surface, var(--background-secondary));
+  color: var(--belle-text, var(--text-normal));
+  border: 1px solid var(--belle-border-strong, var(--background-modifier-border));
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.14);
+  font-family: var(--font-interface-theme, var(--font-interface));
+  font-size: 13px;
+  font-weight: 600;
+  pointer-events: none;
+  opacity: var(--belle-swipe-opacity, 0);
+  transform: translate3d(var(--belle-swipe-shift, 0px), -50%, 0);
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease, opacity 160ms ease;
+}
+
+.belle-swipe-pill.is-left {
+  left: 14px;
+}
+
+.belle-swipe-pill.is-right {
+  right: 14px;
+}
+
+.belle-swipe-pill.is-ready {
+  background-color: var(--belle-accent, var(--interactive-accent));
+  border-color: var(--belle-accent, var(--interactive-accent));
+  color: #FCFBF7;
+}

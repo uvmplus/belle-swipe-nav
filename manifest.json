@@ -1,0 +1,10 @@
+{
+  "id": "belle-swipe-nav",
+  "name": "Belle Swipe Nav",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Navigate back and forward using browser-style two-finger horizontal trackpad swipes.",
+  "author": "uvmplus",
+  "authorUrl": "https://github.com/uvmplus",
+  "isDesktopOnly": true
+}
